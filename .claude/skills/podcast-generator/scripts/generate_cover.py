@@ -1,7 +1,7 @@
 """Génère une cover carrée (1:1) pour un épisode de podcast via Gemini Image.
 
 Lit un prompt visuel pré-rédigé (produit par le sub-agent `image-prompt-writer`),
-appelle `google/gemini-3.1-flash-image-preview` sur OpenRouter en 1:1 (compatible
+appelle `google/gemini-nano-banana-3` sur OpenRouter en 1:1 (compatible
 iTunes / AntennaPod / Pocket Casts), et sauve l'image au chemin demandé.
 
 Reprise auto :
@@ -33,7 +33,7 @@ from openai import OpenAI, OpenAIError
 
 from _cost import get_total_usage, write_cost
 
-IMAGE_MODEL: str = "google/gemini-3.1-flash-image-preview"
+IMAGE_MODEL: str = "google/gemini-nano-banana-3"
 IMAGE_ASPECT_RATIO: str = "1:1"
 
 PROJECT_ROOT: Path = Path(__file__).resolve().parent.parent
@@ -109,7 +109,7 @@ def extract_image_bytes(response_data: dict[str, Any]) -> tuple[bytes, str]:
 
 
 def generate_cover_image(client: OpenAI, prompt: str, base_path: Path) -> Path:
-    """Génère la cover via Gemini Image Preview et l'écrit à `base_path` (extension ajustée)."""
+    """Génère la cover via Nano Banana 3 et l'écrit à `base_path` (extension ajustée)."""
     response = client.chat.completions.create(
         model=IMAGE_MODEL,
         messages=[{"role": "user", "content": prompt}],

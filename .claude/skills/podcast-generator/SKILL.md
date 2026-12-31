@@ -200,7 +200,7 @@ uv run --project "$SKILL_DIR" "$SKILL_DIR/scripts/tts.py" \
 Skip if `$OUT_DIR/cover.{png,jpg,webp}` already exists.
 
 The script generates a 1:1 cover (compatible iTunes / AntennaPod /
-Pocket Casts) via Gemini 3.1 Flash Image Preview. Falls back
+Pocket Casts) via Nano Banana 3. Falls back
 automatically to `${SKILL_DIR}/assets/generic_podcast_cover_square.png`
 on image-gen failure.
 

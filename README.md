@@ -28,7 +28,7 @@ Pré-requis :
 - `ffmpeg` + `ffprobe` (système)
 - `OPENROUTER_API_KEY` dans `.claude/skills/podcast-generator/.env`
   (voir `.env.example`). Donne accès à Voxtral (TTS), OpenAI shimmer
-  (TTS backup) et Gemini 3.1 Flash Image Preview (cover).
+  (TTS backup) et Nano Banana 3 (cover).
 
 ## Ajouter un épisode manuellement
 
