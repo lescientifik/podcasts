@@ -12,7 +12,7 @@ on le réutilise sans appel API.
 Usage :
     uv run scripts/tts.py --input outputs/<slug>/podcast-script.md \\
                           --output outputs/<slug>/podcast.mp3 \\
-                          [--voice voxtral_marie | openai_shimmer_125x]
+                          [--voice voxtral_marie | voxtral_marie_curious | openai_shimmer_125x]
 """
 
 from __future__ import annotations
@@ -71,8 +71,14 @@ class VoiceProfile:
 VOICE_PROFILES: dict[str, VoiceProfile] = {
     "voxtral_marie": VoiceProfile(
         name="voxtral_marie",
-        model="mistralai/voxtral-mini-tts-2603",
+        model="mistralai/voxtral-mini-tts-3-1",
         voice="fr_marie_neutral",
+        response_format="mp3",
+    ),
+    "voxtral_marie_curious": VoiceProfile(
+        name="voxtral_marie_curious",
+        model="mistralai/voxtral-mini-tts-3-1",
+        voice="fr_marie_curious",
         response_format="mp3",
     ),
     "openai_shimmer_125x": VoiceProfile(

@@ -184,6 +184,9 @@ uv run --project "$SKILL_DIR" "$SKILL_DIR/scripts/tts.py" \
   --cost-output "$OUT_DIR/cost_tts.json"
 ```
 
+Pour un épisode destiné aux enfants, ajouter `--voice voxtral_marie_curious`
+(ton plus vivant que la voix neutre par défaut).
+
 If the run fails with a Voxtral-specific error (rate limit, server
 error), retry once with the OpenAI backup voice:
 

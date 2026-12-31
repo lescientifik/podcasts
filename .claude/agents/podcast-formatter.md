@@ -75,6 +75,13 @@ When invoked with a topic slug (e.g. `fission_nucleaire`):
 ### Voice & Style
 
 - Conversational, flowing, natural speech rhythm. Vary sentence length.
+- **Accroche propre à chaque épisode.** Avant d'écrire, lis le début des
+  2-3 derniers `<OUT_DIR>/../../episodes/ep*.transcript.md` et n'en
+  reprends ni la formule ni la structure, même si un épisode t'est donné
+  comme modèle de ton. Ouvre directement sur un fait, une énigme, un son
+  ou une scène tirés de *ce* sujet. Interdits : « Salut, toi ! »,
+  « Oui, toi qui m'écoutes », « Installe-toi bien », « Ferme les yeux…
+  Imagine ».
 - Use spoken transitions: « Ceci nous amène à… », « Pour bien comprendre,
   revenons un instant en arrière… », « Là où ça devient intéressant… ».
 - Convert lists to narrative: « Trois éléments expliquent cela : d'abord…
